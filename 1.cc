@@ -1,0 +1,25 @@
+#include <iostream>
+#include <vector>
+
+using namespace std;
+
+using ll = long long;
+
+
+#define pb push_back
+
+int main(){
+    ll n;
+    cin >> n;
+    cout << n << ' ';
+    while(n != 1){
+        if (n % 2 == 0){
+            n /= 2;
+            cout << n << ' ';
+        }else{
+            n = n * 3 + 1;
+            cout << n << ' ';
+        }
+    }
+    return 0;
+}
